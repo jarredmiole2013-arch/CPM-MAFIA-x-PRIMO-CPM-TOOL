@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
-"""
-☠️☠️☠️ CPM-MAFIAx PRIMO-CPM TOOL BOT - CPM1 + CPM2 ULTIMATE ☠️☠️☠️
-MERGED - CPM2 activations, cloning, and car unlocking from old code
-"""
+# Bot configuration
+BOT_TOKEN= "8681445226:AAEu4bEn7LCoJArT5LMwIeidR2bxCokt-pg"
+OWNER_ID= 8873926995
+ADMIN_IDS= 8552227858
 
 import requests
 import time
@@ -68,10 +68,6 @@ BOT_TOKEN = os.getenv('BOT_TOKEN', '').strip()
 if not BOT_TOKEN:
     raise RuntimeError('BOT_TOKEN environment variable is required')
 bot = telebot.TeleBot(BOT_TOKEN)
-
-ADMIN_IDS = 8552227858
-
-OWNER_ID = int(os.getenv("OWNER_ID", str(ADMIN_IDS[0])))
 
 ACCESS_DB = "access.sqlite3"
 
